@@ -2,21 +2,35 @@ Welcome to the LibOptimization wiki!
 
 ![LibOptimization Log](https://github.com/tomitomi3/LibOptimization/blob/master/github_pic/log_liboptimization.png)
 
-### Introduction
+## Introduction
 
 LibOptimization is collection of optimization algorithm for .NET Framework
 
-### Requirements
+## Features
+* (Probably) Easy to use!
+
+## Implement Optimization algorithm 
+**using Derivative**
+* Steepest Descent Method
+* Newton Method
+
+**Derivative free**
+* Nelder Mead Method
+* Hooke and Jeeves of Pattern Search
+* Real-coded Genetic Algorithm Simplex and JGG
+* Real-coded Genetic Algorithm REX and JGG
+
+## Requirements
 
 .NET Framework 4.0
 
-### License
+## License
 
 Microsoft Public License (MS-PL)
 
 http://opensource.org/licenses/MS-PL
 
-### Refference
+## Refference
 
 [1]金谷 健一, "これなら分かる最適化数学―基礎原理から計算手法まで", 共立出版株式会社, 2007年初版第7刷
 
