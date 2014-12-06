@@ -16,7 +16,7 @@ LibOptimization is collection of optimization algorithm for .NET Framework
 
 **Derivative free**
 * Nelder Mead Method
-* Hooke and Jeeves of Pattern Search
+* Hooke and Jeeves of Pattern Search (Direct Search)
 * Real-coded Genetic Algorithm Simplex and JGG
 * Real-coded Genetic Algorithm REX and JGG
 
