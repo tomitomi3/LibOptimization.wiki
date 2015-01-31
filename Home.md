@@ -1,6 +1,6 @@
 # Welcome to the LibOptimization wiki!
 
-![LibOptimization Log](https://github.com/tomitomi3/LibOptimization/blob/master/github_pic/log_liboptimization.png)
+![LibOptimization Log](https://github.com/tomitomi3/LibOptimization/blob/master/github_pic/logo_liboptimization.png)
 
 ## Introduction
 
