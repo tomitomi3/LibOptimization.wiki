@@ -29,7 +29,7 @@ derivative free algorithm
 * Hooke and Jeeves of Pattern Search (Direct Search)
 * Real-coded Genetic Algorithm Simplex and JGG(Just Generation Gap)
 * Real-coded Genetic Algorithm REX(Real-coded Ensemble Crossover) and JGG
-* Particle Swarm Optimization
+* Particle Swarm Optimization(Shi(1998), Eberhart(1998))
 
 How to use
 ==========
