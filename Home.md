@@ -5,7 +5,7 @@ LibOptimization
 
 LibOptimization is collection of optimization algorithm for .NET Framework
 
-LibOptimizationは制約条件の無い最適化を行う.NET Frameworkのライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法、実数値遺伝的アルゴリズム（シンプレクス法、REX法）です。
+LibOptimizationは制約条件の無い最適化を行う.NET Frameworkのライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法、実数値遺伝的アルゴリズム（シンプレクス法、REX法）、粒子群最適化（Particle Swarm Optimization）です。
 
 NuGet
 =====
@@ -29,6 +29,7 @@ derivative free algorithm
 * Hooke and Jeeves of Pattern Search (Direct Search)
 * Real-coded Genetic Algorithm Simplex and JGG(Just Generation Gap)
 * Real-coded Genetic Algorithm REX(Real-coded Ensemble Crossover) and JGG
+* Particle Swarm Optimization
 
 How to use
 ==========
@@ -156,3 +157,6 @@ Refference
 1. 北野宏明編著, “『遺伝的アルゴリズム』”, 産業図書株式会社, 平成5年初版
 1. 樋口 隆英, 筒井 茂義, 山村 雅幸, "実数値GAにおけるシンプレクス交叉", 人工知能学会論文誌Vol. 16 (2001) No. 1 pp.147-155
 1. 小林重信, "実数値GAのフロンティア"，人工知能学会誌 Vol. 24, No. 1, pp.147-162 (2009)
+1. James Kennedy and Russell Eberhart, "Particle Swarm Optimization．", Proceedings of IEEE the International Conference on Neural Networks，1995
+1. Shi, Y. and Eberhart, R.C., "A Modified Particle Swarm Optimizer", Proceedings of Congress on Evolu-tionary Computation, 79-73., 1998
+1. R. C. Eberhart and Y. Shi, "Comparing inertia weights and constriction factors in particle swarm optimization", In Proceedings of the Congress on Evolutionary Computation, vol. 1, pp. 84–88, IEEE, La Jolla, Calif, USA, July 2000.
