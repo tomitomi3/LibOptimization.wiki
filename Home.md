@@ -5,9 +5,9 @@ LibOptimization
 
 LibOptimization is collection of optimization algorithm for .NET Framework
 
-Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Down-Hill simplex method) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm Simplex and JGG, Real-coded Genetic Algorithm REX and JGG and Particle Swarm Optimization(PSO).
+Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Down-Hill simplex method) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm(Simplex and JGG,  REX and JGG) and Particle Swarm Optimization(Basic PSO, AIWPSO).
 
-LibOptimizationは制約条件の無い最適化を行う.NET Frameworkのライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法、実数値遺伝的アルゴリズム（シンプレクス法、REX法）、群知能の一つ粒子群最適化（Particle Swarm Optimization）です。
+LibOptimizationは制約条件の無い最適化を行う.NET Frameworkのライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法、実数値遺伝的アルゴリズム（シンプレクス法、REX法）、群知能の一つ粒子群最適化（基本的なPSO、AIWPSO）です。
 
 How to get
 ==========
@@ -31,7 +31,8 @@ derivative free algorithm
 * Hooke and Jeeves of Pattern Search (Direct Search)
 * Real-coded Genetic Algorithm Simplex and JGG(Just Generation Gap)
 * Real-coded Genetic Algorithm REX(Real-coded Ensemble Crossover) and JGG
-* Particle Swarm Optimization(Shi(1998), Eberhart(1998))
+* Basic Particle Swarm Optimization(Shi(1998), Eberhart(1998))
+* Particle Swarm Optmization with adaptive inertia weight(Nickabadi(2011))
 
 How to use
 ==========
@@ -162,3 +163,4 @@ Refference
 1. James Kennedy and Russell Eberhart, "Particle Swarm Optimization．", Proceedings of IEEE the International Conference on Neural Networks，1995
 1. Shi, Y. and Eberhart, R.C., "A Modified Particle Swarm Optimizer", Proceedings of Congress on Evolu-tionary Computation, 79-73., 1998
 1. R. C. Eberhart and Y. Shi, "Comparing inertia weights and constriction factors in particle swarm optimization", In Proceedings of the Congress on Evolutionary Computation, vol. 1, pp. 84–88, IEEE, La Jolla, Calif, USA, July 2000.
+1. A. Nickabadi, M. M. Ebadzadeh, and R. Safabakhsh, “A novel particle swarm optimization algorithm with adaptive inertia weight,” Applied Soft Computing Journal, vol. 11, no. 4, pp. 3658–3670, 2011.
