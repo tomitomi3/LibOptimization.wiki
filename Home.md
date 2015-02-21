@@ -37,7 +37,7 @@ derivative free algorithm
 How to use
 ==========
 
-Typecal Use
+Typical Use
 
 1. You inherit "absObjectiveFunction" class and design objective function.
 1. Choose an optimization method and implement code.
