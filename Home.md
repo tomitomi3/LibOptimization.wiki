@@ -5,9 +5,9 @@ LibOptimization
 
 LibOptimization is collection of optimization algorithm for .NET Framework
 
-Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Down-Hill simplex method) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm(Simplex and JGG,  REX and JGG) and Particle Swarm Optimization(Basic PSO, AIWPSO).
+Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Down-Hill simplex method) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm(Simplex and JGG,  REX and JGG) and Particle Swarm Optimization(Basic PSO, LDIW-PS, CDIW-PSO, CRIW-PSO, AIW-PSO).
 
-LibOptimizationは制約条件の無い最適化を行う.NET Frameworkのライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法、実数値遺伝的アルゴリズム（シンプレクス法、REX法）、群知能の一つ粒子群最適化（基本的なPSO、AIWPSO）です。
+LibOptimizationは制約条件の無い最適化を行う.NET Frameworkのライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法、実数値遺伝的アルゴリズム（シンプレクス法、REX法）、粒子群最適化（Basic PSO, LDIW-PS, CDIW-PSO, CRIW-PSO, AIW-PSO）です。
 
 How to get
 ==========
@@ -31,8 +31,10 @@ derivative free algorithm
 * Hooke and Jeeves of Pattern Search (Direct Search)
 * Real-coded Genetic Algorithm Simplex and JGG(Just Generation Gap)
 * Real-coded Genetic Algorithm REX(Real-coded Ensemble Crossover) and JGG
-* Basic Particle Swarm Optimization(Shi(1998), Eberhart(1998))
-* Particle Swarm Optmization with adaptive inertia weight(Nickabadi(2011))
+* Basic Particle Swarm Optimization
+* Particle Swarm Optimization using Linear Decrease Inertia Weight
+* Particle Swarm Optimization using Chaotic inertia weight(CDIW-PSO, CRIW-PSO)
+* Particle Swarm Optmization using adaptive inertia weight
 
 How to use
 ==========
@@ -163,4 +165,6 @@ Refference
 1. James Kennedy and Russell Eberhart, "Particle Swarm Optimization．", Proceedings of IEEE the International Conference on Neural Networks，1995
 1. Shi, Y. and Eberhart, R.C., "A Modified Particle Swarm Optimizer", Proceedings of Congress on Evolu-tionary Computation, 79-73., 1998
 1. R. C. Eberhart and Y. Shi, "Comparing inertia weights and constriction factors in particle swarm optimization", In Proceedings of the Congress on Evolutionary Computation, vol. 1, pp. 84–88, IEEE, La Jolla, Calif, USA, July 2000.
+1. Y. Shi and Russell C. Eberhart, "Empirical Study of Particle Swarm Optimization, Proceeding Congress on Evolutionary Computation 1999, Piscataway, 1945-1949
+1. Y. Feng, G. Teng, A. Wang, Y.M. Yao, "Chaotic inertia weight in particle swarm optimization", in: Second International Conference on Innovative Computing, Information and Control (ICICIC 07), 2007, pp. 475–1475.
 1. A. Nickabadi, M. M. Ebadzadeh, and R. Safabakhsh, “A novel particle swarm optimization algorithm with adaptive inertia weight,” Applied Soft Computing Journal, vol. 11, no. 4, pp. 3658–3670, 2011.
