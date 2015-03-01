@@ -3,12 +3,13 @@ LibOptimization
 
 ![LibOptimization Log](https://github.com/tomitomi3/LibOptimization/blob/master/github_pic/logo_liboptimization.png)
 
-LibOptimization is collection of optimization algorithms for .NET Framework.
-LibOptimization facilitate optimization using C#,  VisualBasic.Net and other .Net Frametwork language.
+LibOptimization is optimization algorithm library for .NET Framework.
+This library will probably simplify the optimization using C# and VB.Net and other .NET Framework language.
 
-Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Down-Hill simplex method) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm(Simplex and JGG, REX and JGG) and Particle Swarm Optimization(Basic PSO, LDIW-PS, CDIW-PSO, CRIW-PSO, AIW-PSO).
+Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Original ver, Wikipedia ver) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm(Simplex and JGG, REX and JGG) and Particle Swarm Optimization(Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO).
 
-LibOptimizationは制約条件の無い最適化を行う.NET Frameworkのライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法、実数値遺伝的アルゴリズム（シンプレクス法、REX法）、粒子群最適化（Basic PSO, LDIW-PS, CDIW-PSO, CRIW-PSO, AIW-PSO）です。
+LibOptimizationは制約条件の無い最適化を行う.NET Frameworkのライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法（オリジナルの実装、Wikipediaの実装）
+、実数値遺伝的アルゴリズム（シンプレクス法、REX法）、粒子群最適化（Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO）です。
 
 How to get
 ==========
@@ -28,7 +29,7 @@ require derivative algorithm
 
 derivative free algorithm
 
-* Nelder Mead Method (Down-Hill simplex method)
+* Nelder Mead Method (Original ver, Wikipedia ver)
 * Hooke and Jeeves of Pattern Search (Direct Search)
 * Real-coded Genetic Algorithm Simplex and JGG(Just Generation Gap)
 * Real-coded Genetic Algorithm REX(Real-coded Ensemble Crossover) and JGG
@@ -169,3 +170,4 @@ Refference
 1. Y. Shi and Russell C. Eberhart, "Empirical Study of Particle Swarm Optimization, Proceeding Congress on Evolutionary Computation 1999, Piscataway, 1945-1949
 1. Y. Feng, G. Teng, A. Wang, Y.M. Yao, "Chaotic inertia weight in particle swarm optimization", in: Second International Conference on Innovative Computing, Information and Control (ICICIC 07), 2007, pp. 475–1475.
 1. A. Nickabadi, M. M. Ebadzadeh, and R. Safabakhsh, “A novel particle swarm optimization algorithm with adaptive inertia weight,” Applied Soft Computing Journal, vol. 11, no. 4, pp. 3658–3670, 2011.
+1. Nelder-Mead法(http://ja.wikipedia.org/wiki/Nelder-Mead%E6%B3%95)
