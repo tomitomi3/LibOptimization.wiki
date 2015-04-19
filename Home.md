@@ -31,7 +31,7 @@ derivative free algorithm
 * Nelder Mead Method (Original ver, Wikipedia ver)
 * Hooke and Jeeves of Pattern Search (Direct Search)
 * Real-coded Genetic Algorithm BLX-alpha and JGG(Just Generation Gap)
-* Real-coded Genetic Algorithm Simplex and JGG(Just Generation Gap)
+* Real-coded Genetic Algorithm SPX(Simplex Crossover) and JGG
 * Real-coded Genetic Algorithm REX(Real-coded Ensemble Crossover) and JGG
 * Basic Particle Swarm Optimization
 * Particle Swarm Optimization using Linear Decrease Inertia Weight
