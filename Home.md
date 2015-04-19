@@ -8,9 +8,8 @@ This library will probably simplify the optimization using C# and VB.Net and oth
 
 Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Original ver, Wikipedia ver) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm(Simplex and JGG, REX and JGG) and Particle Swarm Optimization(Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO).
 
-LibOptimizationは制約条件の無い最適化を行う.NET Frameworkのライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法（オリジナルの実装、Wikipediaの実装）
-、実数値遺伝的アルゴリズム（シンプレクス法、REX法）、粒子群最適化（Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO）です。
-
+LibOptimizationは制約条件の無い最適化を行う.NET Framework用のライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法（オリジナルの実装、Wikipediaの実装）
+、実数値遺伝的アルゴリズム（BLXα法、シンプレクス法、REX法、いずれも世代交代はJGGを用いている）、粒子群最適化（Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO）です。
 How to get
 ==========
 
@@ -31,6 +30,7 @@ derivative free algorithm
 
 * Nelder Mead Method (Original ver, Wikipedia ver)
 * Hooke and Jeeves of Pattern Search (Direct Search)
+* Real-coded Genetic Algorithm BLX-alpha and JGG(Just Generation Gap)
 * Real-coded Genetic Algorithm Simplex and JGG(Just Generation Gap)
 * Real-coded Genetic Algorithm REX(Real-coded Ensemble Crossover) and JGG
 * Basic Particle Swarm Optimization
@@ -161,7 +161,8 @@ Refference
 1. Hooke, R. and Jeeves, T.A., ""Direct search" solution of numerical and statistical problems", Journal of the Association for Computing Machinery (ACM) 8 (2), pp212–229.
 1. J.A.Nelder and R.Mead, "A simplex method for function minimization" ,The Computer Journal vol.7, 308–313 (1965)
 1. W.H.Press， B.P.Flannery，S.A.Teukolsky，W.T.Vetterlin, "NUMERICAL RECIPES in C 日本語版 C言語による数値計算のレシピ", 株式会社技術評論社, 平成19年 初版 第14刷,
-1. 北野宏明編著, “『遺伝的アルゴリズム』”, 産業図書株式会社, 平成5年初版
+1. 北野宏明編著, "『遺伝的アルゴリズム』", 産業図書株式会社, 平成5年初版
+1. 北野宏明 (編集), "遺伝的アルゴリズム 4", 産業図書出版株式会社, 2000年初版
 1. 樋口 隆英, 筒井 茂義, 山村 雅幸, "実数値GAにおけるシンプレクス交叉", 人工知能学会論文誌Vol. 16 (2001) No. 1 pp.147-155
 1. 小林重信, "実数値GAのフロンティア"，人工知能学会誌 Vol. 24, No. 1, pp.147-162 (2009)
 1. James Kennedy and Russell Eberhart, "Particle Swarm Optimization．", Proceedings of IEEE the International Conference on Neural Networks，1995
