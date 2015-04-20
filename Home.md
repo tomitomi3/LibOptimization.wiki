@@ -8,8 +8,9 @@ This library will probably simplify the optimization using C# and VB.Net and oth
 
 Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Original ver, Wikipedia ver) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm(Simplex and JGG, REX and JGG) and Particle Swarm Optimization(Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO).
 
-LibOptimizationは制約条件の無い最適化を行う.NET Framework用のライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法（オリジナルの実装、Wikipediaの実装）
-、実数値遺伝的アルゴリズム（BLX-α法、シンプレクス法、REX法、いずれも世代交代はJGGを用いている）、粒子群最適化（Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO）です。
+LibOptimizationは制約条件の無い最適化を行う.NET Framework用のライブラリです。
+
+実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法（オリジナルの実装、Wikipediaの実装）、実数値遺伝的アルゴリズム（BLX-α法、シンプレクス法、REX法、いずれも世代交代はJGGを用いている）、粒子群最適化（Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO）です。
 How to get
 ==========
 
@@ -107,7 +108,7 @@ clsUtil.DebugValue(optimization)
 ```
 
 * Multi point and MultiThread
-** Multipoint avoids Local minimum by preparing many values.
+* Multipoint avoids Local minimum by preparing many values.
 ```vb
 'prepare many optimization class.
 Dim multipointNumber As Integer = 30
