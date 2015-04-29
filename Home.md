@@ -42,6 +42,10 @@ derivative free algorithm
 * Particle Swarm Optimization using Chaotic inertia weight(CDIW-PSO, CRIW-PSO)
 * Particle Swarm Optmization using adaptive inertia weight
 
+derivative free algorithm (Randomized algorithm)
+
+* Simulated Annealing
+
 How to use
 ==========
 
@@ -177,3 +181,4 @@ Refference
 1. Y. Feng, G. Teng, A. Wang, Y.M. Yao, "Chaotic inertia weight in particle swarm optimization", in: Second International Conference on Innovative Computing, Information and Control (ICICIC 07), 2007, pp. 475–1475.
 1. A. Nickabadi, M. M. Ebadzadeh, and R. Safabakhsh, “A novel particle swarm optimization algorithm with adaptive inertia weight,” Applied Soft Computing Journal, vol. 11, no. 4, pp. 3658–3670, 2011.
 1. Nelder-Mead法(http://ja.wikipedia.org/wiki/Nelder-Mead%E6%B3%95)
+1. 焼きなまし法(http://ja.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E3%81%AA%E3%81%BE%E3%81%97%E6%B3%95)
