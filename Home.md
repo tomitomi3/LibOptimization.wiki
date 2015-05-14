@@ -22,12 +22,12 @@ PM> Install-Package LibOptimization
 Implement Optimization algorithm
 ================================
 
-require derivative algorithm
+Require derivative algorithm
 
 * Steepest Descent Method
 * Newton Method
 
-derivative free algorithm
+Derivative free algorithm
 
 * Nelder Mead Method (Original ver, Wikipedia ver)
 * Hooke and Jeeves of Pattern Search (Direct Search)
@@ -45,7 +45,7 @@ Nature inspired derivative free algorithm
 * Differential Evolution(DE/rand/1/bin, DE/rand/2/bin, DE/best/1/bin, DE/best/2/bin)
 * Standrad Cuckoo Search
 
-derivative free algorithm (Randomized algorithm)
+Derivative free algorithm (Randomized algorithm)
 
 * Simulated Annealing
 
