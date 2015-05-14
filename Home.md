@@ -117,8 +117,7 @@ End If
 clsUtil.DebugValue(optimization)
 ```
 
-* Multi point and MultiThread
-* Multipoint avoids Local minimum by preparing many values.
+* Multi point and MultiThread. Multipoint avoids Local minimum by preparing many values.
 ```vb
 'prepare many optimization class.
 Dim multipointNumber As Integer = 30
