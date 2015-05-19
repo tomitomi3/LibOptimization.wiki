@@ -3,6 +3,8 @@ LibOptimization
 
 ![LibOptimization Log](https://github.com/tomitomi3/LibOptimization/blob/master/github_pic/logo_liboptimization.png)
 
+# Introduction
+
 LibOptimization is optimization algorithm library for .NET Framework.
 This library will probably simplify the optimization using C# and VB.Net and other .NET Framework language.
 
@@ -11,28 +13,26 @@ Implementing optimization algorithm are Steepest Descent Method, Newton Method, 
 LibOptimizationは制約条件の無い最適化を行う.NET Framework用のライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法（オリジナルの実装、Wikipediaの実装）
 、実数値遺伝的アルゴリズム（BLX-α、UNDX、SPX（シンプレクス）、REX、世代交代はJGG）、粒子群最適化（Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO）、Differential Evolution(差分進化？ DE/rand/1/bin, DE/rand/2/bin, DE/best/1/bin, DE/best/2/bin)、Cuckoo Search（Matlabコードの移植版）、焼きなまし法です。
 
-How to get
-==========
+# How to get
 
 URL:https://www.nuget.org/packages/LibOptimization/
 ```
 PM> Install-Package LibOptimization
 ```
 
-Implement Optimization algorithm
-================================
+# Implement Optimization algorithm
 
-Require derivative algorithm
+## Require derivative algorithm
 
 * Steepest Descent Method
 * Newton Method
 
-Derivative free algorithm
+## Derivative free algorithm
 
 * Nelder Mead Method (Original ver, Wikipedia ver)
 * Hooke and Jeeves of Pattern Search (Direct Search)
 
-Nature inspired derivative free algorithm
+## Nature inspired derivative free algorithm
 
 * Real-coded Genetic Algorithm BLX-alpha and JGG(Just Generation Gap)
 * Real-coded Genetic Algorithm UNDX(Unimodal Normal Distribution Crossover) and JGG
@@ -45,12 +45,11 @@ Nature inspired derivative free algorithm
 * Differential Evolution(DE/rand/1/bin, DE/rand/2/bin, DE/best/1/bin, DE/best/2/bin)
 * Standrad Cuckoo Search
 
-Derivative free algorithm (Randomized algorithm)
+## Derivative free algorithm (Randomized algorithm)
 
 * Simulated Annealing
 
-How to use
-==========
+# How to use
 
 Typical Use
 
@@ -59,8 +58,7 @@ Typical Use
 1. Do optimization.
 1. Get result and evaluate.
 
-Sample code
-===========
+# Sample code
 
 * Typical use code
 ```vb
@@ -151,21 +149,18 @@ Else
 End If
 ```
 
-License
-=======
+# License
 
 Microsoft Public License (MS-PL)
 
 http://opensource.org/licenses/MS-PL
 
-Requirements
-============
+# Requirements
 
 .NET Framework 4.0
 
 
-Refference
-==========
+# Refference
 
 1. 金谷 健一, "これなら分かる最適化数学―基礎原理から計算手法まで", 共立出版株式会社, 2007年初版第7刷
 1. Hooke, R. and Jeeves, T.A., ""Direct search" solution of numerical and statistical problems", Journal of the Association for Computing Machinery (ACM) 8 (2), pp212–229.
