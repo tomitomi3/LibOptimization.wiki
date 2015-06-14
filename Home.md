@@ -149,6 +149,25 @@ Else
 End If
 ```
 
+* Least squares method (最小二乗法)
+
+You design the evaluation function to minimize residual sum of squares. The following example estimate a parameter of the multinomial expression.
+
+```vb
+    Public Overrides Function F(x As List(Of Double)) As Double
+        Dim sumDiffSquare As Double = 0
+
+        For Each temp In Me.datas
+            'e.g a * x^4 + b * x^3 + c * x^2 + d * x^4 + e
+            Dim predict = x(0) * temp(0) ^ 4 + x(1) * temp(0) ^ 3 + x(2) * temp(0) ^ 2 + x(3) * temp(0) + x(4)
+            Dim diffSquare = (temp(1) - predict) ^ 2
+            sumDiffSquare += diffSquare
+        Next
+
+        Return sumDiffSquare
+    End Function
+```
+
 # License
 
 Microsoft Public License (MS-PL)
