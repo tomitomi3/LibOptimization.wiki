@@ -76,6 +76,20 @@ Else
 End If
 ```
 
+* Set of initial value and the initial position. Initial value is generated in the range of 2.5 and 3.5.
+```vb
+        With Nothing
+            Dim optimization As New clsOptRealGASPX(New clsBenchSphere(2))
+            optimization.InitialPosition = {3, 3}
+            optimization.InitialValueRange = 0.5
+            optimization.Init()
+            While (optimization.DoIteration(5) = False)
+                clsUtil.DebugValue(optimization, ai_isOutValue:=False)
+            End While
+            clsUtil.DebugValue(optimization)
+        End With
+```
+
 * When you want result every 5 times.
 ```vb
 With Nothing
