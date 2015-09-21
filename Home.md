@@ -44,6 +44,7 @@ PM> Install-Package LibOptimization
 * Particle Swarm Optmization using adaptive inertia weight
 * Differential Evolution(DE/rand/1/bin, DE/rand/2/bin, DE/best/1/bin, DE/best/2/bin)
 * Standrad Cuckoo Search
+* FireFly algorithm
 
 ## Derivative free algorithm (Randomized algorithm)
 
