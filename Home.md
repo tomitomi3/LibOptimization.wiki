@@ -8,10 +8,10 @@ LibOptimization
 LibOptimization is optimization algorithm library for .NET Framework.
 This library will probably simplify the optimization using C# and VB.Net and other .NET Framework language.
 
-Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Original ver, Wikipedia ver) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm(BLX-alpha and JGG, UNDX and JGG Simplex and JGG, REX and JGG), Particle Swarm Optimization(Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO), Differential Evolution(DE/rand/1/bin, DE/rand/2/bin, DE/best/1/bin, DE/best/2/bin), FireFly, Cuckoo Search(Standard) and Simulated Annealing.
+Implementing optimization algorithm are Steepest Descent Method, Newton Method, Nelder Mead Method (Original ver, Wikipedia ver) ,Hooke and Jeeves of Pattern Search (Direct Search), Real-coded Genetic Algorithm(BLX-alpha and JGG, UNDX and JGG Simplex and JGG, REX and JGG, PCX and G3(Generalize Generation Gap)), Particle Swarm Optimization(Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO), Differential Evolution(DE/rand/1/bin, DE/rand/2/bin, DE/best/1/bin, DE/best/2/bin), FireFly, Cuckoo Search(Standard) and Simulated Annealing.
 
 LibOptimizationは制約条件の無い最適化を行う.NET Framework用のライブラリです。実装しているアルゴリズムは最急降下法、ニュートン法、HookeJeevesのパターンサーチ法、Nelder-Mead法（オリジナルの実装、Wikipediaの実装）
-、実数値遺伝的アルゴリズム（BLX-α、UNDX、SPX（シンプレクス）、REX、世代交代はJGG）、粒子群最適化（Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO）、Differential Evolution(差分進化？ DE/rand/1/bin, DE/rand/2/bin, DE/best/1/bin, DE/best/2/bin)、ホタルアルゴリズム、Cuckoo Search（Matlabコードの移植版）、焼きなまし法です。
+、実数値遺伝的アルゴリズム（BLX-α、UNDX、SPX（シンプレクス）、REX、世代交代はJGG、PCX（世代交代はG3））、粒子群最適化（Basic PSO, LDIW-PSO, CDIW-PSO, CRIW-PSO, AIW-PSO）、Differential Evolution(差分進化？ DE/rand/1/bin, DE/rand/2/bin, DE/best/1/bin, DE/best/2/bin)、ホタルアルゴリズム、Cuckoo Search（Matlabコードの移植版）、焼きなまし法です。
 
 # How to get
 
@@ -38,6 +38,7 @@ PM> Install-Package LibOptimization
 * Real-coded Genetic Algorithm UNDX(Unimodal Normal Distribution Crossover) and JGG
 * Real-coded Genetic Algorithm SPX(Simplex Crossover) and JGG
 * Real-coded Genetic Algorithm REX(Real-coded Ensemble Crossover) and JGG
+* Real-coded Genetic Algorithm PCX(Parent Centric Recombination) and G3(Generalize Generation Gap)
 * Basic Particle Swarm Optimization
 * Particle Swarm Optimization using Linear Decrease Inertia Weight
 * Particle Swarm Optimization using Chaotic inertia weight(CDIW-PSO, CRIW-PSO)
@@ -220,3 +221,4 @@ http://opensource.org/licenses/MS-PL
 1. 焼きなまし法(http://ja.wikipedia.org/wiki/%E7%84%BC%E3%81%8D%E3%81%AA%E3%81%BE%E3%81%97%E6%B3%95)
 1. X. S. Yang, “Firefly algorithms for multimodal optimization,” in Proceedings of the 5th International Conference on Stochastic Algorithms: Foundation and Applications (SAGA '09), vol. 5792 of Lecture notes in Computer Science, pp. 169–178, 2009.
 1. Firefly Algorithm (http://www.mathworks.com/matlabcentral/fileexchange/29693-firefly-algorithm)
+1. Kalyanmoy Deb, Dhiraj Joshi and Ashish Anand, "Real-Coded Evolutionary Algorithms with Parent-Centric Recombination", KanGAL Report No. 2001003
